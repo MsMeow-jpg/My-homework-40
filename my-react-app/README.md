@@ -95,3 +95,32 @@ After this, the project will be available at:
 http://localhost:5173
 ```
 ---
+🌐 Demo
+
+🔗 Live demo:
+https://my-homework-40.vercel.app/
+---
+📦 Functionality
+- ControlledForm manages form values with useState
+- UncontrolledForm accesses input values with useRef
+- DataFetcher loads user data from a server using useEffect
+- loading, error, and success states are displayed during data fetching
+- Vite starter design with hero image, logos, and information sections
+---
+🧠 What we learned
+- Creating React components
+- Splitting components into separate files
+- Working with controlled components
+- Working with uncontrolled components
+- Using useRef
+- Fetching data with useEffect
+- Handling loading and error states
+- Vite project structure
+---
+✍️ Author
+
+GitHub: MsMeow-jpg
+---
+📌 Note
+
+This project was completed as part of a React + Vite course assignment.
